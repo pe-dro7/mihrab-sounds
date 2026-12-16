@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "updatedAt": "2026-12-16",
+  "baseUrl": "https://cdn.jsdelivr.net/gh/pe-dro7/mihrab-sounds@main/",
+  "fallbackBaseUrl": "https://raw.githubusercontent.com/pe-dro7/mihrab-sounds/main/",
+  "categories": [
+    {"id":"haramain","title":{"ar":"الحرمين الشريفين","en":"The Two Holy Mosques","fr":"Les Deux Saintes Mosquées"},"sortOrder":1},
+    {"id":"maghreb","title":{"ar":"المغرب العربي","en":"Maghreb","fr":"Maghreb"},"sortOrder":2},
+    {"id":"egypt_levant","title":{"ar":"مصر والشام والأقصى","en":"Egypt, Levant & Al-Aqsa","fr":"Égypte, Levant & Al-Aqsa"},"sortOrder":3},
+    {"id":"gulf","title":{"ar":"الخليج العربي","en":"Arabian Gulf","fr":"Golfe Arabique"},"sortOrder":4},
+    {"id":"turkey_world","title":{"ar":"تركيا والعالم الإسلامي","en":"Turkey & Islamic World","fr":"Turquie & Monde Islamique"},"sortOrder":5}
+  ],
+  "muezzins": [
+    {"id":"makkah_ali_mulla","name":{"ar":"الشيخ علي أحمد ملا","en":"Sheikh Ali Ahmed Mulla","fr":"Cheikh Ali Ahmed Mulla"},"subtitle":{"ar":"المسجد الحرام - مكة المكرمة","en":"Masjid al-Haram - Makkah","fr":"Mosquée al-Haram - La Mecque"},"countryCode":"SA","categoryId":"haramain","isFeatured":true,"isNew":false,"sortOrder":1,"audioVersion":1,"hasFajr":true,"audio":{"regularPath":"audio/regular/makkah_ali_mulla.mp3","fajrPath":"audio/fajr/makkah_ali_mulla_fajr.mp3","previewPath":null,"durationSec":205,"fileSizeKb":1640,"fajrFileSizeKb":1780}},
+    {"id":"madinah_essam_bukhari","name":{"ar":"الشيخ عصام بخاري","en":"Sheikh Essam Bukhari","fr":"Cheikh Essam Boukhari"},"subtitle":{"ar":"المسجد النبوي - المدينة المنورة","en":"Al-Masjid an-Nabawi - Madinah","fr":"Mosquée du Prophète - Médine"},"countryCode":"SA","categoryId":"haramain","isFeatured":true,"isNew":false,"sortOrder":2,"audioVersion":1,"hasFajr":true,"audio":{"regularPath":"audio/regular/madinah_essam_bukhari.mp3","fajrPath":"audio/fajr/madinah_essam_bukhari_fajr.mp3","previewPath":null,"durationSec":190,"fileSizeKb":1520,"fajrFileSizeKb":1650}},
+    {"id":"morocco_traditional","name":{"ar":"الأذان المغربي الأصيل","en":"Traditional Moroccan Adhan","fr":"Adhan Marocain Traditionnel"},"subtitle":{"ar":"المملكة المغربية","en":"Morocco","fr":"Maroc"},"countryCode":"MA","categoryId":"maghreb","isFeatured":true,"isNew":true,"sortOrder":3,"audioVersion":1,"hasFajr":false,"audio":{"regularPath":"audio/regular/morocco_traditional.mp3","fajrPath":null,"previewPath":null,"durationSec":175,"fileSizeKb":1400,"fajrFileSizeKb":null}},
+    {"id":"aqsa_naji_qazzaz","name":{"ar":"الشيخ ناجي قزاز","en":"Sheikh Naji Qazzaz","fr":"Cheikh Naji Qazzaz"},"subtitle":{"ar":"المسجد الأقصى المبارك - القدس","en":"Al-Aqsa Mosque - Jerusalem","fr":"Mosquée Al-Aqsa - Jérusalem"},"countryCode":"PS","categoryId":"egypt_levant","isFeatured":true,"isNew":false,"sortOrder":4,"audioVersion":1,"hasFajr":false,"audio":{"regularPath":"audio/regular/aqsa_naji_qazzaz.mp3","fajrPath":null,"previewPath":null,"durationSec":188,"fileSizeKb":1500,"fajrFileSizeKb":null}},
+    {"id":"egypt_abdulbasit","name":{"ar":"الشيخ عبد الباسط عبد الصمد","en":"Sheikh Abdul Basit Abdus Samad","fr":"Cheikh Abdel Basset Abdessamad"},"subtitle":{"ar":"جمهورية مصر العربية","en":"Egypt","fr":"Égypte"},"countryCode":"EG","categoryId":"egypt_levant","isFeatured":false,"isNew":false,"sortOrder":5,"audioVersion":1,"hasFajr":false,"audio":{"regularPath":"audio/regular/egypt_abdulbasit.mp3","fajrPath":null,"previewPath":null,"durationSec":198,"fileSizeKb":1580,"fajrFileSizeKb":null}},
+    {"id":"kuwait_mishary_alafasy","name":{"ar":"الشيخ مشاري راشد العفاسي","en":"Sheikh Mishary Rashid Alafasy","fr":"Cheikh Mishary Rashid Alafasy"},"subtitle":{"ar":"الكويت","en":"Kuwait","fr":"Koweït"},"countryCode":"KW","categoryId":"gulf","isFeatured":true,"isNew":false,"sortOrder":6,"audioVersion":1,"hasFajr":true,"audio":{"regularPath":"audio/regular/kuwait_mishary_alafasy.mp3","fajrPath":"audio/fajr/kuwait_mishary_alafasy_fajr.mp3","previewPath":null,"durationSec":182,"fileSizeKb":1460,"fajrFileSizeKb":1540}},
+    {"id":"turkey_istanbul_hijaz","name":{"ar":"أذان إسطنبول - مقام الحجاز","en":"Istanbul Adhan - Maqam Hijaz","fr":"Adhan d'Istanbul - Maqam Hijaz"},"subtitle":{"ar":"تركيا","en":"Turkey","fr":"Turquie"},"countryCode":"TR","categoryId":"turkey_world","isFeatured":false,"isNew":true,"sortOrder":7,"audioVersion":1,"hasFajr":false,"audio":{"regularPath":"audio/regular/turkey_istanbul_hijaz.mp3","fajrPath":null,"previewPath":null,"durationSec":195,"fileSizeKb":1560,"fajrFileSizeKb":null}}
+  ]
+}
